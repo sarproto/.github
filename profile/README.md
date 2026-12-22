@@ -11,6 +11,7 @@ Open-source VPN clients and a self-hosted control panel for **TrustTunnel** — 
 | [ttui-client-macos](https://github.com/trusttunnel-ui/ttui-client-macos) | macOS client (Avalonia) |
 | [ttui-client-android](https://github.com/trusttunnel-ui/ttui-client-android) | Android client (native VpnService) |
 | [ttui-client-ios](https://github.com/trusttunnel-ui/ttui-client-ios) | iOS client (NetworkExtension) |
+| [sarproto](https://github.com/trusttunnel-ui/sarproto) | Next-generation tunnel protocol for TrustTunnel UI (QUIC, TLS 1.3, roaming) |
 | [ttui-client-shared](https://github.com/trusttunnel-ui/ttui-client-shared) | Shared portable .NET layer: models, routing, subscriptions, view models |
 
 ## Quick start
