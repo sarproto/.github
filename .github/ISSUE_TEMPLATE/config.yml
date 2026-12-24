@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://sarproto.github.io/
+    about: Read guides, protocol specifications, and troubleshooting docs before opening an issue.
+  - name: Security Vulnerability
+    url: https://github.com/sarproto/.github/blob/main/SECURITY.md
+    about: Please report security issues privately rather than in public issues.
