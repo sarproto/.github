@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a defect in SarTun protocol, panel, or clients
+description: Report a defect in Saturn protocol, panel, or clients
 labels: ["bug"]
 body:
   - type: textarea

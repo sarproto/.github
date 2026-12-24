@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Documentation
-    url: https://sartun-vpn.github.io/
+    url: https://saturn-vpn.github.io/
     about: Read guides, protocol specifications, and troubleshooting docs before opening an issue.
   - name: Security Vulnerability
-    url: https://github.com/sartun-vpn/.github/blob/main/SECURITY.md
+    url: https://github.com/saturn-vpn/.github/blob/main/SECURITY.md
     about: Please report security issues privately rather than in public issues.

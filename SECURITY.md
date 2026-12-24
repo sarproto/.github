@@ -2,17 +2,17 @@
 
 ## Supported Versions
 
-Only the latest stable release of each SarTun repository receives security fixes:
+Only the latest stable release of each Saturn repository receives security fixes:
 
 | Repository | Supported Release |
 | --- | --- |
-| [`sartun`](https://github.com/sartun-vpn/sartun) | `v0.2.x` |
-| [`st-panel`](https://github.com/sartun-vpn/st-panel) | `26.12.x` |
-| [`st-client-shared`](https://github.com/sartun-vpn/st-client-shared) | `v1.2.x` |
-| [`st-client-windows`](https://github.com/sartun-vpn/st-client-windows) | `v1.2.x` |
-| [`st-client-macos`](https://github.com/sartun-vpn/st-client-macos) | `v1.2.x` |
-| [`st-client-android`](https://github.com/sartun-vpn/st-client-android) | `v1.2.x` |
-| [`st-client-ios`](https://github.com/sartun-vpn/st-client-ios) | `v1.2.x` |
+| [`saturn`](https://github.com/saturn-vpn/saturn) | `v0.2.x` |
+| [`saturn-panel`](https://github.com/saturn-vpn/saturn-panel) | `26.12.x` |
+| [`saturn-client-shared`](https://github.com/saturn-vpn/saturn-client-shared) | `v1.2.x` |
+| [`saturn-client-windows`](https://github.com/saturn-vpn/saturn-client-windows) | `v1.2.x` |
+| [`saturn-client-macos`](https://github.com/saturn-vpn/saturn-client-macos) | `v1.2.x` |
+| [`saturn-client-android`](https://github.com/saturn-vpn/saturn-client-android) | `v1.2.x` |
+| [`saturn-client-ios`](https://github.com/saturn-vpn/saturn-client-ios) | `v1.2.x` |
 
 ## Reporting a Vulnerability
 
@@ -28,4 +28,4 @@ We aim to acknowledge reports within 72 hours and coordinate a fix before public
 
 ## Verification
 
-Always verify release artifacts against the attached `SHA256SUMS.txt` file and review our [Security Model documentation](https://sartun-vpn.github.io/guide/security).
+Always verify release artifacts against the attached `SHA256SUMS.txt` file and review our [Security Model documentation](https://saturn-vpn.github.io/guide/security).
