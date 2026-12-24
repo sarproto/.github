@@ -1,19 +1,19 @@
-# Contributing to SarProto
+# Contributing to SarTun
 
-Thank you for helping improve **SarProto**!
+Thank you for helping improve **SarTun**!
 
 ## Getting Started
 
-1. Read our [Code of Conduct](CODE_OF_CONDUCT.md) and the [Contributing docs](https://sarproto.github.io/contributing/).
-2. Fork the target repository and create a focused branch from `main` (or `dev` for `sp-panel`).
+1. Read our [Code of Conduct](CODE_OF_CONDUCT.md) and the [Contributing docs](https://sartun-vpn.github.io/contributing/).
+2. Fork the target repository and create a focused branch from `main` (or `dev` for `st-panel`).
 3. Make clean, well-scoped changes matching the repository conventions.
 
 ## Local Checks
 
-- **`sarproto` (Rust):** `cargo fmt --all -- --check`, `cargo clippy --workspace --all-targets -- -D warnings`, `cargo test --workspace --locked`
-- **`sp-panel` (Python / Go):** `python3 -m unittest discover -s tests`, `gofmt -l .`, `go vet ./...`, `go test -race ./...`
+- **`sartun` (Rust):** `cargo fmt --all -- --check`, `cargo clippy --workspace --all-targets -- -D warnings`, `cargo test --workspace --locked`
+- **`st-panel` (Python / Go):** `python3 -m unittest discover -s tests`, `gofmt -l .`, `go vet ./...`, `go test -race ./...`
 - **`.NET 10` clients & shared core:** `python3 shared/scripts/check-ui-contract.py --repo .`, `dotnet build -c Release`, `dotnet test -c Release --no-build`
-- **Docs (`sarproto.github.io`):** `npm install && npm run docs:build`
+- **Docs (`sartun-vpn.github.io`):** `npm install && npm run docs:build`
 
 ## Submitting a Pull Request
 
